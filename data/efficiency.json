@@ -1,0 +1,29 @@
+{
+  "baseline": "random",
+  "scores": [
+    {
+      "diet": "random",
+      "mean_density": 8.784431029563615,
+      "mean_ppl": 31.225568771660587,
+      "loss_reduction": 0.0,
+      "process_seconds": 741.6622353800049,
+      "efficiency": 0.0
+    },
+    {
+      "diet": "filtered",
+      "mean_density": 9.377455872969579,
+      "mean_ppl": 37.22899667412579,
+      "loss_reduction": -6.0034279024652015,
+      "process_seconds": 978.6767850360047,
+      "efficiency": -0.0006541464420178247
+    },
+    {
+      "diet": "cosmopedia",
+      "mean_density": 9.123326655948539,
+      "mean_ppl": 51.26705506166468,
+      "loss_reduction": -20.04148629000409,
+      "process_seconds": 1384.186139835998,
+      "efficiency": -0.0015870192874910208
+    }
+  ]
+}
